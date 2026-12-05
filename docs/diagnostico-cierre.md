@@ -20,8 +20,9 @@ Crear un mundo, esperar un minuto, salir y volver a entrar.
 Contiene las definiciones y recursos actuales, incluida la abeja, pero NO registra ni
 incluye el script JavaScript ni su dependencia de API. No funcionan el contagio
 programado, la Luna Roja programada ni los componentes personalizados de objetos.
-Pueden aparecer avisos sobre componentes de objetos no registrados; no probar esos
-objetos. Esta variante solo prueba carga, recursos y comportamiento nativo.
+Las referencias a componentes personalizados de objetos se eliminan en esta variante
+para que no haya componentes sin registrar. Esta variante solo prueba carga, recursos
+y comportamiento nativo.
 Crear otro mundo, esperar, salir y volver a entrar. Si se mantiene estable, invocar
 `/summon parasitos:infected_bee` con trucos habilitados y observar si el cierre se
 produce justo al aparecer. No abrir una partida habitual con esta variante.
@@ -43,3 +44,28 @@ resolución de versión de API no identifican por sí solas una causa de cierre.
 
 Generación reproducible: `python tools/build_diagnostics.py`.
 No se ejecutó Minecraft en el entorno de desarrollo.
+
+
+## Segunda ronda: separación de packs
+
+Resultados del usuario: A se cierra; B original también se cierra durante la carga y
+muestra errores de componentes de objetos. No se conoce todavía la causa del cierre.
+B se regeneró sin referencias a componentes personalizados de objetos. Se incluyen:
+
+- **C_SOLO_BP_SIN_SCRIPT**: únicamente comportamiento, sin script ni dependencia del
+  RP; objetos sin componentes personalizados. No valida texturas, sonido ni modelos;
+  los mobs personalizados pueden ser invisibles al no haber RP. No usar en partidas.
+- **D_SOLO_RECURSOS**: únicamente RP, sin dependencia de BP. Conserva materiales,
+  texturas, MERS y capacidad PBR; no ejecuta código ni genera las entidades del addon.
+  Los modelos de mobs personalizados no se prueban en ejecución porque no hay BP.
+
+Activar C como comportamiento o D como recursos, NUNCA ambos a la vez ni con otro
+pack. Usar mundos nuevos independientes y recursos globales desactivados. Mantener
+el mismo modo gráfico para comparar. Si D falla, probarlo por separado con modo gráfico
+básico (sin Vibrant Visuals/RTX, si el dispositivo ofrece esas opciones).
+
+Si C falla y D no: priorizar definiciones del BP/carga de contenido. Si D falla y C no:
+priorizar RP/renderizado. Si ambos funcionan: investigar combinación y recursos de
+entidades activados al aparecer. Si ambos fallan: comprobar un mundo sin packs,
+versión exacta y dispositivo antes de atribuir una causa. Ningún resultado aislado
+prueba una causa definitiva. No es necesario repetir A.
