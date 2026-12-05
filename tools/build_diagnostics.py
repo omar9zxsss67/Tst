@@ -18,6 +18,24 @@ def files_at_base():
 def current_files():
     return {p.relative_to(ROOT).as_posix(): p.read_bytes() for folder in FOLDERS for p in (ROOT / folder).rglob('*') if p.is_file() and p.name != '.gitkeep'}
 
+def basic_render_files():
+    """Diagnostic only: remove advanced rendering as a group, keep color textures."""
+    files = current_files()
+    files = {k: v for k, v in files.items()
+             if not k.endswith('.texture_set.json')
+             and not k.endswith('_mers.tga')
+             and '/materials/' not in k}
+    key = FOLDERS[1] + '/manifest.json'
+    manifest = json.loads(files[key])
+    manifest.pop('capabilities', None)
+    files[key] = json.dumps(manifest, indent=2, ensure_ascii=False).encode()
+    key = FOLDERS[1] + '/entity/blood_skybox.entity.json'
+    client = json.loads(files[key])
+    client['minecraft:client_entity']['description']['materials']['default'] = 'entity_alphatest'
+    files[key] = json.dumps(client, indent=2, ensure_ascii=False).encode()
+    return files
+
+
 def build(label, files, no_script=False, folders=FOLDERS):
     files = {k: v for k, v in files.items() if k.split("/")[0] in folders}
     ids = {}
@@ -72,3 +90,4 @@ if __name__ == '__main__':
 
     build('C_SOLO_BP_SIN_SCRIPT', current_files(), no_script=True, folders=(FOLDERS[0],))
     build('D_SOLO_RECURSOS', current_files(), folders=(FOLDERS[1],))
+    build('E_RECURSOS_BASICOS', basic_render_files(), folders=(FOLDERS[1],))

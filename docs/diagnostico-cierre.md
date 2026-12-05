@@ -69,3 +69,21 @@ priorizar RP/renderizado. Si ambos funcionan: investigar combinación y recursos
 entidades activados al aparecer. Si ambos fallan: comprobar un mundo sin packs,
 versión exacta y dispositivo antes de atribuir una causa. Ningún resultado aislado
 prueba una causa definitiva. No es necesario repetir A.
+
+## Tercera ronda: recursos básicos
+
+El usuario informa que C carga sin cierre, pero D se cierra. Esto reproduce el cierre
+con el RP solo; no identifica todavía el archivo responsable ni excluye fallos
+adicionales en otros subsistemas.
+
+**E_RECURSOS_BASICOS** conserva los recursos de D excepto el conjunto de renderizado
+avanzado: retira la capacidad PBR, texture sets, mapas MERS y materiales personalizados;
+el cliente del cielo referencia el material estándar `entity_alphatest`.
+Solo contiene RP, sin BP ni script. Las texturas de color, modelos, animaciones,
+controladores, niebla y sonidos permanecen. No promete conservar el aspecto del cielo.
+
+Probar E solo como recursos de un mundo nuevo, sin recursos globales ni otros packs,
+con el mismo modo gráfico usado al probar D. Si E carga, el siguiente paso es separar
+PBR/MERS del material personalizado; esta prueba no permite distinguirlos entre sí.
+Si E se cierra, seguir revisando los recursos conservados y la compatibilidad del
+cliente. E no es todavía una corrección validada ni una versión completa para jugar.
