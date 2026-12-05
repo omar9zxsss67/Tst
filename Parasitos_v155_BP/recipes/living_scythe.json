@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "parasitos:living_scythe"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "FFC",
+      " B ",
+      "B  "
+    ],
+    "key": {
+      "F": {
+        "item": "parasitos:parasite_flesh"
+      },
+      "C": {
+        "item": "parasitos:parasite_core"
+      },
+      "B": {
+        "item": "minecraft:bone"
+      }
+    },
+    "unlock": [
+      {
+        "item": "parasitos:parasite_core"
+      }
+    ],
+    "result": {
+      "item": "parasitos:living_scythe"
+    }
+  }
+}

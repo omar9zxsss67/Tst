@@ -1,0 +1,38 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "parasitos:living_scythe_from_infected_bone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "FFC",
+      " B ",
+      "B  "
+    ],
+    "key": {
+      "F": {
+        "item": "parasitos:parasite_flesh"
+      },
+      "C": {
+        "item": "parasitos:parasite_core"
+      },
+      "B": {
+        "item": "parasitos:infected_bone"
+      }
+    },
+    "unlock": [
+      {
+        "item": "parasitos:parasite_core"
+      },
+      {
+        "item": "parasitos:infected_bone"
+      }
+    ],
+    "result": {
+      "item": "parasitos:living_scythe"
+    }
+  }
+}

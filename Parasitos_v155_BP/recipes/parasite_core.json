@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "parasitos:parasite_core"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "FFF",
+      "FFF",
+      "FFF"
+    ],
+    "key": {
+      "F": {
+        "item": "parasitos:parasite_flesh"
+      }
+    },
+    "unlock": [
+      {
+        "item": "parasitos:parasite_flesh"
+      }
+    ],
+    "result": {
+      "item": "parasitos:parasite_core"
+    }
+  }
+}
