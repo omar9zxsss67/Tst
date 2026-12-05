@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Parásitos: Infección v1.5.5 (Luna Roja Cielo Infinito)",
+    "description": "Luna Roja con cielo y horizonte rojo sangre infinito (visible desde cuevas, cero efecto burbuja, sin filtro ni lluvia, 60 FPS).",
+    "uuid": "fac10924-7f07-4ce5-88a6-d488cbc439dc",
+    "version": [
+      1,
+      5,
+      5
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "0792fc71-1220-4842-9bd6-3f73c8a244f1",
+      "version": [
+        1,
+        5,
+        5
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "c2fe8be2-019c-4ebb-beaf-91130ca70994",
+      "entry": "scripts/main.js",
+      "version": [
+        1,
+        5,
+        5
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "991b4d37-33b9-47d9-b290-edc8a5e01ea5",
+      "version": [
+        1,
+        5,
+        5
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.9.0"
+    }
+  ]
+}
