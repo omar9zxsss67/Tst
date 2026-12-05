@@ -1,0 +1,44 @@
+# Distribución completa con render básico 1.5.7
+
+## Evidencia
+
+El usuario probó Minecraft 1.26.60.4 en un POCO X7 Pro:
+- C (BP sin script): no se cierra.
+- D (RP original solo): se cierra.
+- E (RP básico solo): no se cierra.
+
+La diferencia D/E implica el conjunto retirado (capacidad PBR, texture sets/MERS,
+material personalizado del cielo). No distingue el archivo culpable ni demuestra
+que todos los modos gráficos del dispositivo fallen. No hay evidencia para
+atribuirlo a falta de potencia o al script.
+
+## Paquete completo candidato
+
+`artifacts/Parasitos_v1.5.7_render_basico.mcaddon` conserva entidades, abeja,
+script y sus componentes de objetos, recetas, botín y recursos de color. Aplica
+la misma transformación de renderizado que E. No es la prueba sin scripts.
+Contiene BP y RP en carpetas. Mantiene UUID del addon normal, con versiones y
+dependencias entre packs elevadas a 1.5.7 para facilitar su actualización.
+
+Los archivos fuente avanzados permanecen intactos. La transformación se aplica
+al construir esta distribución con `python tools/build_compat.py`.
+
+## Cambios visuales y límites
+
+Sin mapas MERS ni capacidad PBR; los ojos mantienen el color rojo sin la emisión
+avanzada. El cielo usa `entity_alphatest`, no el material personalizado. Su aspecto,
+transparencia, iluminación y profundidad pueden diferir mucho del original.
+Se conserva la lógica de Luna Roja, pero su representación debe probarse: que E
+cargue no valida la entidad del cielo porque E no la genera. No se garantiza el
+cielo rojo original, su visibilidad desde cuevas ni una tasa de FPS.
+
+## Instalación y comprobación pendientes
+
+Respaldar los mundos antes de importar. Desactivar A/B/C/D/E y versiones antiguas
+en el mundo; activar solo el BP y RP normales 1.5.7. Probar en un mundo nuevo sin
+otros addons/recursos globales, entrar, salir y volver a entrar; invocar la abeja
+y probar una Luna Roja solo en ese mundo de pruebas (el comando altera la hora).
+
+La integridad del ZIP, JSON, dependencias y presencia de script/componentes se
+comprueban al construir. El paquete completo aún requiere prueba en el dispositivo;
+el éxito de E es evidencia parcial, no una corrección total confirmada.
