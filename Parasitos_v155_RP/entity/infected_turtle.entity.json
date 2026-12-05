@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "parasitos:infected_turtle",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/parasitos/infected_turtle"
+      },
+      "geometry": {
+        "default": "geometry.parasitos.infected_turtle"
+      },
+      "animations": {
+        "writhe": "animation.parasitos.writhe",
+        "move": "animation.parasitos.turtle_move"
+      },
+      "scripts": {
+        "animate": [
+          "writhe",
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "texture": "parasitos_egg_infected_turtle"
+      }
+    }
+  }
+}

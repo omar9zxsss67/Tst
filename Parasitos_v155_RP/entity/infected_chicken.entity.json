@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "parasitos:infected_chicken",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/parasitos/infected_chicken"
+      },
+      "geometry": {
+        "default": "geometry.parasitos.infected_chicken"
+      },
+      "animations": {
+        "writhe": "animation.parasitos.writhe",
+        "move": "animation.parasitos.chicken_move"
+      },
+      "scripts": {
+        "animate": [
+          "writhe",
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "texture": "parasitos_egg_infected_chicken"
+      }
+    }
+  }
+}

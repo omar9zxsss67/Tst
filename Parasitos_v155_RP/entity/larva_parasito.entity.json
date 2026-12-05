@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "parasitos:larva_parasito",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/parasitos/larva_parasito"
+      },
+      "geometry": {
+        "default": "geometry.parasitos.larva_parasito"
+      },
+      "animations": {
+        "writhe": "animation.parasitos.writhe",
+        "move": "animation.parasitos.larva_move"
+      },
+      "scripts": {
+        "animate": [
+          "writhe",
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "texture": "parasitos_egg_larva_parasito"
+      }
+    }
+  }
+}

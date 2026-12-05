@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "parasitos:blood_skybox",
+      "materials": {
+        "default": "parasitos_skybox"
+      },
+      "textures": {
+        "default": "textures/entity/parasitos/blood_skybox"
+      },
+      "geometry": {
+        "default": "geometry.parasitos.blood_skybox"
+      },
+      "animations": {
+        "scale": "animation.parasitos.blood_skybox.scale"
+      },
+      "scripts": {
+        "animate": [
+          "scale"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.parasitos.blood_skybox"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "parasitos:flesh_abomination",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/parasitos/flesh_abomination"
+      },
+      "geometry": {
+        "default": "geometry.parasitos.flesh_abomination"
+      },
+      "animations": {
+        "writhe": "animation.parasitos.writhe",
+        "move": "animation.parasitos.abomination_move"
+      },
+      "scripts": {
+        "animate": [
+          "writhe",
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "texture": "parasitos_egg_flesh_abomination"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "parasitos:infected_trader_llama",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/parasitos/infected_trader_llama"
+      },
+      "geometry": {
+        "default": "geometry.parasitos.infected_trader_llama"
+      },
+      "animations": {
+        "writhe": "animation.parasitos.writhe",
+        "move": "animation.parasitos.llama_move"
+      },
+      "scripts": {
+        "animate": [
+          "writhe",
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "texture": "parasitos_egg_infected_trader_llama"
+      }
+    }
+  }
+}
