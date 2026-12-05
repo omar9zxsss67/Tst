@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "parasitos:blood_moon_fog"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 600.0,
+        "fog_end": 1200.0,
+        "fog_color": "#FF0008",
+        "render_distance_type": "fixed"
+      },
+      "weather": {
+        "fog_start": 600.0,
+        "fog_end": 1200.0,
+        "fog_color": "#FF0008",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}
