@@ -237,6 +237,11 @@
                       "test": "is_family",
                       "subject": "other",
                       "value": "turtle"
+                    },
+                    {
+                      "test": "is_family",
+                      "subject": "other",
+                      "value": "bee"
                     }
                   ]
                 }

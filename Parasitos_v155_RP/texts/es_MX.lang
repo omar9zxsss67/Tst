@@ -61,3 +61,5 @@ item.spawn_egg.entity.parasitos:infected_spider.name=Huevo generador de Araña P
 entity.parasitos:flesh_abomination.name=Gólem de Hierro Parasitario Infectado
 item.spawn_egg.entity.parasitos:flesh_abomination.name=Huevo generador de Gólem de Hierro Parasitario Infectado
 entity.parasitos:blood_skybox.name=Cielo Carmesí
+entity.parasitos:infected_bee.name=Abeja Parasitaria Infectada
+item.spawn_egg.entity.parasitos:infected_bee.name=Huevo generador de Abeja Parasitaria Infectada

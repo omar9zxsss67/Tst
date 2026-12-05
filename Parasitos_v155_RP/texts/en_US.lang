@@ -61,3 +61,5 @@ item.spawn_egg.entity.parasitos:infected_spider.name=Spawn Infected Parasite Spi
 entity.parasitos:flesh_abomination.name=Infected Parasite Iron Golem
 item.spawn_egg.entity.parasitos:flesh_abomination.name=Spawn Infected Parasite Iron Golem
 entity.parasitos:blood_skybox.name=Crimson Sky
+entity.parasitos:infected_bee.name=Infected Parasitic Bee
+item.spawn_egg.entity.parasitos:infected_bee.name=Infected Bee Spawn Egg

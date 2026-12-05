@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "parasitos:infected_bee",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/parasitos/infected_bee"
+      },
+      "geometry": {
+        "default": "geometry.parasitos.infected_bee"
+      },
+      "animations": {
+        "fly": "animation.parasitos.infected_bee.fly"
+      },
+      "scripts": {
+        "animate": [
+          "fly"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#48202B",
+        "overlay_color": "#C84442"
+      }
+    }
+  }
+}

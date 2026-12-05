@@ -30,6 +30,7 @@ const SKYBOX_ENTITY_ID = "parasitos:blood_skybox";
 const SKYBOX_TAG = "parasitos:skybox_active";
 
 const HOST_TO_INFECTED = new Map([
+  ["minecraft:bee",                "parasitos:infected_bee"],
   ["minecraft:sheep",              "parasitos:infected_sheep"],
   ["minecraft:cow",                "parasitos:infected_cow"],
   ["minecraft:mooshroom",          "parasitos:infected_cow"],
@@ -93,6 +94,7 @@ const FIRE_CAUSES = new Set(["fire", "fireTick", "lava", "magma"]);
 
 // Weighted spawn table ONLY of Infected Host Mobs (NEVER flesh_abomination: Iron Golem only!)
 const INFECTED_MOB_SPAWN_POOL = [
+  { id: "parasitos:infected_bee",          weight: 3 },
   { id: "parasitos:infected_human",        weight: 20 },
   { id: "parasitos:infected_spider",       weight: 14 },
   { id: "parasitos:infected_sheep",        weight: 12 },

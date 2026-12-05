@@ -223,6 +223,18 @@
             "pitch": 0.78
           }
         }
+      },
+      "parasitos:infected_bee": {
+        "volume": 0.65,
+        "pitch": [
+          0.65,
+          0.85
+        ],
+        "events": {
+          "ambient": "mob.bee.loop.aggressive",
+          "hurt": "mob.bee.hurt",
+          "death": "mob.bee.death"
+        }
       }
     }
   }
