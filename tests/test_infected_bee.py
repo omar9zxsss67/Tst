@@ -29,6 +29,21 @@ class InfectedBeeTests(unittest.TestCase):
         self.assertIn('parasite', components['minecraft:type_family']['family'])
         self.assertTrue((BP / components['minecraft:loot']['table']).is_file())
 
+    def test_hover_height_is_an_object_range(self):
+        components = load(BP / 'entities/infected_bee.json')['minecraft:entity']['components']
+        height = components['minecraft:behavior.random_hover']['hover_height']
+        self.assertIsInstance(height, dict)
+        self.assertEqual(set(height), {'min', 'max'})
+        self.assertLessEqual(height['min'], height['max'])
+
+    def test_pack_versions_match_dependencies(self):
+        manifests = [load(pack / 'manifest.json') for pack in (BP, RP)]
+        versions = {m['header']['uuid']: m['header']['version'] for m in manifests}
+        for manifest in manifests:
+            for dependency in manifest.get('dependencies', []):
+                if 'uuid' in dependency:
+                    self.assertEqual(dependency['version'], versions[dependency['uuid']])
+
     def test_contagion_and_wave_integration(self):
         script = (BP / 'scripts/main.js').read_text()
         self.assertIn('["minecraft:bee",                "parasitos:infected_bee"]', script)

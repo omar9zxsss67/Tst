@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Parásitos: Infección v1.5.5 (Luna Roja Cielo Infinito)",
+    "name": "Parásitos: Infección v1.5.6 (Luna Roja Cielo Infinito)",
     "description": "Luna Roja con cielo y horizonte rojo sangre infinito (visible desde cuevas, cero efecto burbuja, sin filtro ni lluvia, 60 FPS).",
     "uuid": "fac10924-7f07-4ce5-88a6-d488cbc439dc",
     "version": [
       1,
       5,
-      5
+      6
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         5,
-        5
+        6
       ]
     },
     {
@@ -33,7 +33,7 @@
       "version": [
         1,
         5,
-        5
+        6
       ]
     }
   ],
@@ -43,7 +43,7 @@
       "version": [
         1,
         5,
-        5
+        6
       ]
     },
     {
