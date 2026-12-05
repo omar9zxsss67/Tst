@@ -1,0 +1,325 @@
+{
+  "format_version": "1.26.50",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "parasitos:infected_turtle",
+      "is_summonable": true,
+      "is_spawnable": true,
+      "spawn_category": "monster"
+    },
+    "component_groups": {
+      "parasitos:water_combat": {
+        "minecraft:attack": {
+          "damage": 6
+        },
+        "minecraft:behavior.melee_box_attack": {
+          "priority": 2,
+          "speed_multiplier": 1.0,
+          "track_target": true
+        },
+        "minecraft:behavior.hurt_by_target": {
+          "priority": 1,
+          "entity_types": [
+            {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "parasite"
+                  },
+                  {
+                    "test": "in_water",
+                    "subject": "other",
+                    "operator": "==",
+                    "value": true
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "minecraft:behavior.nearest_attackable_target": {
+          "priority": 3,
+          "reselect_targets": true,
+          "persist_time": 0.0,
+          "within_radius": 22.0,
+          "entity_types": [
+            {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "in_water",
+                    "subject": "other",
+                    "operator": "==",
+                    "value": true
+                  },
+                  {
+                    "any_of": [
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "player"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "axolotl"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "dolphin"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "irongolem"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "snowgolem"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "max_dist": 22
+            },
+            {
+              "filters": {
+                "all_of": [
+                  {
+                    "test": "in_water",
+                    "subject": "other",
+                    "operator": "==",
+                    "value": true
+                  },
+                  {
+                    "test": "is_family",
+                    "subject": "other",
+                    "operator": "!=",
+                    "value": "parasite"
+                  },
+                  {
+                    "any_of": [
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "turtle"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "sheep"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "cow"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "mushroomcow"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "pig"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "chicken"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "wolf"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "fox"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "llama"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "trader_llama"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "villager"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "wandering_trader"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "horse"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "donkey"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "goat"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "rabbit"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "max_dist": 20
+            }
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "parasite",
+          "infected",
+          "infected_turtle",
+          "aquatic",
+          "monster",
+          "mob"
+        ]
+      },
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0,
+        "breathes_water": true,
+        "breathes_air": true,
+        "generates_bubbles": false
+      },
+      "minecraft:collision_box": {
+        "width": 1.2,
+        "height": 0.55
+      },
+      "minecraft:health": {
+        "value": 34,
+        "max": 34
+      },
+      "minecraft:hurt_on_condition": {
+        "damage_conditions": [
+          {
+            "filters": {
+              "test": "in_lava",
+              "subject": "self",
+              "operator": "==",
+              "value": true
+            },
+            "cause": "lava",
+            "damage_per_tick": 6
+          }
+        ]
+      },
+      "minecraft:movement": {
+        "value": 0.1
+      },
+      "minecraft:underwater_movement": {
+        "value": 0.18
+      },
+      "minecraft:water_movement": {
+        "drag_factor": 0.9
+      },
+      "minecraft:navigation.generic": {
+        "is_amphibious": true,
+        "can_path_over_water": false,
+        "can_swim": true,
+        "can_walk": true,
+        "can_sink": false,
+        "avoid_damage_blocks": true
+      },
+      "minecraft:movement.amphibious": {
+        "max_turn": 8.0
+      },
+      "minecraft:jump.static": {},
+      "minecraft:nameable": {},
+      "minecraft:knockback_resistance": {
+        "value": 0.35
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/loot_infected_turtle.json"
+      },
+      "minecraft:experience_reward": {
+        "on_death": "query.last_hit_by_player ? 10 : 0"
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {}
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable_by_entity": {},
+      "minecraft:pushable_by_block": {},
+      "minecraft:conditional_bandwidth_optimization": {},
+      "minecraft:behavior.move_to_water": {
+        "priority": 4,
+        "search_range": 20,
+        "search_height": 6,
+        "goal_radius": 1.5
+      },
+      "minecraft:behavior.random_swim": {
+        "priority": 5,
+        "interval": 0,
+        "xz_dist": 24,
+        "y_dist": 10
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 7,
+        "interval": 80,
+        "speed_multiplier": 0.8
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 8,
+        "look_distance": 8.0
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 9
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "parasitos:water_combat"
+          ]
+        }
+      },
+      "parasitos:enable_water_combat": {
+        "add": {
+          "component_groups": [
+            "parasitos:water_combat"
+          ]
+        }
+      },
+      "parasitos:disable_water_combat": {
+        "remove": {
+          "component_groups": [
+            "parasitos:water_combat"
+          ]
+        }
+      }
+    }
+  }
+}
