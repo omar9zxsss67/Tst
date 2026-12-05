@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Parásitos: Recursos v1.5.5 (Luna Roja Cielo Infinito)",
+    "description": "Skybox rojo sangre infinito detrás del terreno y visible desde cuevas (sin burbuja, sin filtro, 60 FPS) para Parásitos v1.5.5.",
+    "uuid": "991b4d37-33b9-47d9-b290-edc8a5e01ea5",
+    "version": [
+      1,
+      5,
+      5
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b91bd634-eed9-4f5f-beb7-4cf1bae94546",
+      "version": [
+        1,
+        5,
+        5
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "fac10924-7f07-4ce5-88a6-d488cbc439dc",
+      "version": [
+        1,
+        5,
+        5
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

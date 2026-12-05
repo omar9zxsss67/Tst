@@ -1,0 +1,229 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "parasitos:infected_llama": {
+        "volume": 1.0,
+        "pitch": [
+          0.58,
+          0.76
+        ],
+        "events": {
+          "ambient": "mob.llama.idle",
+          "hurt": "mob.llama.hurt",
+          "death": "mob.llama.death",
+          "shoot": "mob.llama.spit",
+          "step": {
+            "sound": "mob.llama.step",
+            "volume": 0.22,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_trader_llama": {
+        "volume": 1.0,
+        "pitch": [
+          0.54,
+          0.72
+        ],
+        "events": {
+          "ambient": "mob.llama.idle",
+          "hurt": "mob.llama.hurt",
+          "death": "mob.llama.death",
+          "shoot": "mob.llama.spit",
+          "step": {
+            "sound": "mob.llama.step",
+            "volume": 0.24,
+            "pitch": 0.78
+          }
+        }
+      },
+      "parasitos:infected_sheep": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.72
+        ],
+        "events": {
+          "ambient": "mob.sheep.say",
+          "hurt": "mob.sheep.say",
+          "death": "mob.sheep.say",
+          "step": {
+            "sound": "mob.sheep.step",
+            "volume": 0.18,
+            "pitch": 0.8
+          }
+        }
+      },
+      "parasitos:infected_cow": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.72
+        ],
+        "events": {
+          "ambient": "mob.cow.say",
+          "hurt": "mob.cow.hurt",
+          "death": "mob.cow.hurt",
+          "step": {
+            "sound": "mob.cow.step",
+            "volume": 0.2,
+            "pitch": 0.8
+          }
+        }
+      },
+      "parasitos:infected_pig": {
+        "volume": 1.0,
+        "pitch": [
+          0.55,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.pig.say",
+          "hurt": "mob.pig.say",
+          "death": "mob.pig.death",
+          "step": {
+            "sound": "mob.pig.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_chicken": {
+        "volume": 1.0,
+        "pitch": [
+          0.58,
+          0.76
+        ],
+        "events": {
+          "ambient": "mob.chicken.say",
+          "hurt": "mob.chicken.hurt",
+          "death": "mob.chicken.hurt",
+          "step": {
+            "sound": "mob.chicken.step",
+            "volume": 0.15,
+            "pitch": 0.85
+          }
+        }
+      },
+      "parasitos:infected_wolf": {
+        "volume": 1.0,
+        "pitch": [
+          0.56,
+          0.74
+        ],
+        "events": {
+          "ambient": "mob.wolf.growl",
+          "hurt": "mob.wolf.hurt",
+          "death": "mob.wolf.death",
+          "step": {
+            "sound": "mob.wolf.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_human": {
+        "volume": 1.0,
+        "pitch": [
+          0.6,
+          0.78
+        ],
+        "events": {
+          "ambient": "mob.zombie_villager.say",
+          "hurt": "mob.zombie_villager.hurt",
+          "death": "mob.zombie_villager.death",
+          "step": {
+            "sound": "mob.zombie.step",
+            "volume": 0.2,
+            "pitch": 0.85
+          }
+        }
+      },
+      "parasitos:infected_spider": {
+        "volume": 1.0,
+        "pitch": [
+          0.58,
+          0.76
+        ],
+        "events": {
+          "ambient": "mob.spider.say",
+          "hurt": "mob.spider.say",
+          "death": "mob.spider.death",
+          "step": {
+            "sound": "mob.spider.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:larva_parasito": {
+        "volume": 0.9,
+        "pitch": [
+          0.68,
+          0.88
+        ],
+        "events": {
+          "ambient": "mob.silverfish.say",
+          "hurt": "mob.silverfish.hit",
+          "death": "mob.silverfish.kill",
+          "step": {
+            "sound": "mob.silverfish.step",
+            "volume": 0.15,
+            "pitch": 0.9
+          }
+        }
+      },
+      "parasitos:flesh_abomination": {
+        "volume": 1.25,
+        "pitch": [
+          0.48,
+          0.64
+        ],
+        "events": {
+          "ambient": "mob.ravager.ambient",
+          "hurt": "mob.ravager.hurt",
+          "death": "mob.ravager.death",
+          "step": {
+            "sound": "mob.ravager.step",
+            "volume": 0.35,
+            "pitch": 0.7
+          }
+        }
+      },
+      "parasitos:infected_fox": {
+        "volume": 1.0,
+        "pitch": [
+          0.58,
+          0.76
+        ],
+        "events": {
+          "ambient": "mob.fox.aggro",
+          "hurt": "mob.fox.hurt",
+          "death": "mob.fox.death",
+          "step": {
+            "sound": "mob.fox.step",
+            "volume": 0.18,
+            "pitch": 0.82
+          }
+        }
+      },
+      "parasitos:infected_turtle": {
+        "volume": 1.0,
+        "pitch": [
+          0.54,
+          0.72
+        ],
+        "events": {
+          "ambient": "mob.turtle.ambient",
+          "hurt": "mob.turtle.hurt",
+          "death": "mob.turtle.death",
+          "step": {
+            "sound": "mob.turtle.walk",
+            "volume": 0.22,
+            "pitch": 0.78
+          }
+        }
+      }
+    }
+  }
+}
