@@ -1,0 +1,96 @@
+{
+  "resource_pack_name": "parasitos_infeccion",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "parasitos:parasite_flesh": {
+      "textures": "textures/items/parasitos/parasite_flesh"
+    },
+    "parasitos:parasite_core": {
+      "textures": "textures/items/parasitos/parasite_core"
+    },
+    "parasitos:purifier_serum": {
+      "textures": "textures/items/parasitos/purifier_serum"
+    },
+    "parasitos:living_scythe": {
+      "textures": "textures/items/parasitos/living_scythe"
+    },
+    "parasitos_egg_larva_parasito": {
+      "textures": "textures/items/parasitos/spawn_egg_larva_parasito"
+    },
+    "parasitos_egg_infected_sheep": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_sheep"
+    },
+    "parasitos_egg_infected_cow": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_cow"
+    },
+    "parasitos_egg_infected_pig": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_pig"
+    },
+    "parasitos_egg_infected_chicken": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_chicken"
+    },
+    "parasitos_egg_infected_wolf": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_wolf"
+    },
+    "parasitos_egg_infected_human": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_human"
+    },
+    "parasitos_egg_infected_spider": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_spider"
+    },
+    "parasitos_egg_flesh_abomination": {
+      "textures": "textures/items/parasitos/spawn_egg_flesh_abomination"
+    },
+    "parasitos_egg_infected_llama": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_llama"
+    },
+    "parasitos_egg_infected_trader_llama": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_trader_llama"
+    },
+    "parasitos_egg_infected_fox": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_fox"
+    },
+    "parasitos_egg_infected_turtle": {
+      "textures": "textures/items/parasitos/spawn_egg_infected_turtle"
+    },
+    "parasitos:infected_mutton": {
+      "textures": "textures/items/parasitos/infected_mutton"
+    },
+    "parasitos:infected_beef": {
+      "textures": "textures/items/parasitos/infected_beef"
+    },
+    "parasitos:infected_porkchop": {
+      "textures": "textures/items/parasitos/infected_porkchop"
+    },
+    "parasitos:infected_chicken_meat": {
+      "textures": "textures/items/parasitos/infected_chicken_meat"
+    },
+    "parasitos:infected_berries": {
+      "textures": "textures/items/parasitos/infected_berries"
+    },
+    "parasitos:infected_kelp": {
+      "textures": "textures/items/parasitos/infected_kelp"
+    },
+    "parasitos:infected_spider_eye": {
+      "textures": "textures/items/parasitos/infected_spider_eye"
+    },
+    "parasitos:infected_leather": {
+      "textures": "textures/items/parasitos/infected_leather"
+    },
+    "parasitos:infected_wool_tuft": {
+      "textures": "textures/items/parasitos/infected_wool_tuft"
+    },
+    "parasitos:infected_feather": {
+      "textures": "textures/items/parasitos/infected_feather"
+    },
+    "parasitos:infected_bone": {
+      "textures": "textures/items/parasitos/infected_bone"
+    },
+    "parasitos:infected_string": {
+      "textures": "textures/items/parasitos/infected_string"
+    },
+    "parasitos:infected_scute": {
+      "textures": "textures/items/parasitos/infected_scute"
+    }
+  }
+}
