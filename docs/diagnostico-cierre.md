@@ -87,3 +87,25 @@ con el mismo modo gráfico usado al probar D. Si E carga, el siguiente paso es s
 PBR/MERS del material personalizado; esta prueba no permite distinguirlos entre sí.
 Si E se cierra, seguir revisando los recursos conservados y la compatibilidad del
 cliente. E no es todavía una corrección validada ni una versión completa para jugar.
+
+## F: Molang .y/.z al generar abejas infectadas
+
+El usuario indica que los mensajes «unable to find member variable .y/.z» aparecen
+al colocar abejas infectadas. Es una correlación de reproducción, no identifica
+por sí sola la expresión responsable. Las expresiones locales de la animación de
+la abeja no contienen accesos .y/.z explícitos.
+
+`Parasitos_DIAGNOSTICO_F_ABEJA_SIN_ANIMACION.mcaddon` es el addon completo con render
+básico y UUID de prueba independientes, conservando scripts, árbol, iconos originales,
+textura, geometría y comportamiento de la abeja. Solo desactiva las referencias
+que ejecutan la animación visual de la abeja; sus alas quedan quietas, pero conserva
+vuelo y combate. No es una solución definitiva ni una nueva versión estable.
+
+Activar únicamente BP/RP de F en un mundo nuevo sin otros packs. Invocar una abeja
+con `/summon parasitos:infected_bee` en un lugar vacío. Observar si aparecen mensajes
+nuevos (el historial de errores anteriores no se borra automáticamente).
+Si desaparece el error, investigar la ruta de animación. Si persiste, la animación
+local no es necesaria para reproducirlo: revisar render/controller, geometría,
+comportamiento, efectos y registro completo. No cambiar el diseño por esta prueba.
+
+Generación: `python tools/build_bee_animation_probe.py`.
