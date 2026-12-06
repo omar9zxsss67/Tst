@@ -1,48 +1,55 @@
-"""Rebuild the original bee pixel-art assets. Requires Pillow (pip install Pillow)."""
+"""Infect the vanilla bee texture without changing its UV layout or silhouette.
+Requires Pillow. Reference assets and origin: tools/reference/README.md.
+"""
 from pathlib import Path
-from PIL import Image, ImageDraw
-import random
+from PIL import Image
+import json
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'Parasitos_v155_RP/textures/entity/parasitos'
 
-def main():
-    rng = random.Random(155)
-    image = Image.new('RGBA', (64, 64), (0, 0, 0, 0))
-    p = image.load()
-    # 16px tiles: striped chitin, exposed flesh, face, wing, bone, dark legs.
-    palettes = [((43,24,24), (145,91,36)), ((105,24,38), (166,51,60)),
-                ((63,27,28), (101,45,31)), ((96,46,55), (180,125,126)),
-                ((162,135,98), (218,194,142)), ((32,19,25), (64,31,40))]
-    for tile, (dark, light) in enumerate(palettes):
-        ox, oy = (tile % 4)*16, (tile // 4)*16
-        for y in range(16):
-            for x in range(16):
-                base = light if (tile == 0 and (y//3)%2) or (tile != 0 and rng.random() < .3) else dark
-                n = rng.randint(-9,9)
-                alpha = 255
-                if tile == 3:
-                    # Ragged membranes, opaque pixel veins and transparent missing edges.
-                    alpha = 0 if (x > 12 and (x+y)%4 < 2) else 255
-                    base = (210,154,148) if x%5 == 0 or y == x//2+3 else base
-                p[ox+x,oy+y] = tuple(max(0,min(255,c+n)) for c in base)+(alpha,)
-    draw = ImageDraw.Draw(image)
-    # Dedicated face tile (32..47, 0..15): dark sockets and diseased red eyes.
-    for x in (33,42):
-        draw.rectangle((x,3,x+4,9),fill=(20,8,15,255))
-        draw.rectangle((x+1,4,x+3,7),fill=(245,39,47,255))
-        draw.point((x+1,4),fill=(255,166,117,255))
-    draw.line([(39,1),(38,5),(40,8),(39,14)], fill=(205,67,65,255),width=1)
-    draw.rectangle((37,11,42,13),fill=(26,8,14,255))
-    for x in (37,39,42): draw.point((x,11),fill=(224,197,147,255))
-    OUT.mkdir(parents=True,exist_ok=True)
-    image.save(OUT/'infected_bee.png')
-    mers = Image.new('RGBA',(64,64),(0,0,210,0))
-    for y in range(64):
-        for x in range(64):
-            r,g,b,a = image.getpixel((x,y))
-            if r > 230 and g < 180 and a:
-                mers.putpixel((x,y),(0,180,180,0))
-    mers.save(OUT/'infected_bee_mers.tga')
 
-if __name__ == '__main__': main()
+def main():
+    image = Image.open(ROOT / 'tools/reference/bee.png').convert('RGBA')
+    # Retain vanilla stripes and shading; muted ochre rather than replacing the bee.
+    for y in range(18):
+        for x in range(34):
+            r, g, b, a = image.getpixel((x, y))
+            if not a:
+                continue
+            if r > 150 and g > 90:
+                image.putpixel((x, y), (int(r*.82), int(g*.69), int(b*.67), a))
+    # Localized flesh patches on body faces, respecting the original opaque mask.
+    for cx, cy, radius in ((5, 12, 2), (24, 12, 2), (20, 5, 2), (30, 15, 1)):
+        for y in range(cy-radius, cy+radius+1):
+            for x in range(cx-radius, cx+radius+1):
+                if abs(x-cx)+abs(y-cy) <= radius and image.getpixel((x,y))[3]:
+                    color = (151, 43, 49, 255) if (x+y)%3 else (89, 24, 33, 255)
+                    image.putpixel((x,y), color)
+    # Vanilla eye shapes stay in place; only their colors change.
+    for y in range(13, 16):
+        for x in (10, 11, 15, 16):
+            image.putpixel((x,y), (125, 20, 33, 255))
+    for x in (11, 15):
+        image.putpixel((x,13), (248, 75, 65, 255))
+    # Subtle pink tint on existing wing pixels, preserving their alpha exactly.
+    original = Image.open(ROOT / 'tools/reference/bee.png').convert('RGBA')
+    for y in range(18, 34):
+        for x in range(30):
+            r,g,b,a = original.getpixel((x,y))
+            if a:
+                image.putpixel((x,y), (r, int(g*.82), int(b*.82), a))
+    OUT.mkdir(parents=True, exist_ok=True)
+    image.save(OUT / 'infected_bee.png')
+    mers = Image.new('RGBA', image.size, (0, 0, 210, 0))
+    for x in (11,15):
+        mers.putpixel((x,13), (0,180,180,0))
+    mers.save(OUT / 'infected_bee_mers.tga')
+    # Exact vanilla cubes, UVs, pivots and bones; only namespace is changed.
+    geo = json.loads((ROOT / 'tools/reference/bee.geo.json').read_text())
+    geo['minecraft:geometry'][0]['description']['identifier'] = 'geometry.parasitos.infected_bee'
+    (ROOT / 'Parasitos_v155_RP/models/entity/infected_bee.geo.json').write_text(
+        json.dumps(geo, indent=2) + '\n')
+
+if __name__ == '__main__':
+    main()

@@ -29,6 +29,13 @@ class InfectedBeeTests(unittest.TestCase):
         self.assertIn('parasite', components['minecraft:type_family']['family'])
         self.assertTrue((BP / components['minecraft:loot']['table']).is_file())
 
+    def test_vanilla_bee_geometry_preserved(self):
+        reference = load(ROOT / 'tools/reference/bee.geo.json')['minecraft:geometry'][0]
+        actual = load(RP / 'models/entity/infected_bee.geo.json')['minecraft:geometry'][0]
+        self.assertEqual(reference['bones'], actual['bones'])
+        for field in ('texture_width', 'texture_height', 'visible_bounds_width', 'visible_bounds_height'):
+            self.assertEqual(reference['description'][field], actual['description'][field])
+
     def test_hover_height_is_an_object_range(self):
         components = load(BP / 'entities/infected_bee.json')['minecraft:entity']['components']
         height = components['minecraft:behavior.random_hover']['hover_height']
@@ -68,6 +75,9 @@ class InfectedBeeTests(unittest.TestCase):
             if 'parent' in bone:
                 self.assertIn(bone['parent'], bones)
             for cube in bone.get('cubes', []):
+                if isinstance(cube['uv'], list):
+                    self.assertTrue(all(0 <= value < 64 for value in cube['uv']))
+                    continue
                 for uv in cube['uv'].values():
                     for start, size in zip(uv['uv'], uv['uv_size']):
                         self.assertLessEqual(start + size, 64)

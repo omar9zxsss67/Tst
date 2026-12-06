@@ -7,27 +7,13 @@
         "body": {
           "position": [
             0,
-            "math.sin(query.life_time * 360) * 0.35",
+            "math.sin(query.life_time * 360) * 0.2",
             0
           ],
           "rotation": [
-            "-8 + math.sin(query.life_time * 210) * 3",
+            0,
             0,
             0
-          ]
-        },
-        "left_wing": {
-          "rotation": [
-            0,
-            0,
-            "math.sin(query.life_time * 3200) * 55"
-          ]
-        },
-        "right_wing": {
-          "rotation": [
-            0,
-            0,
-            "-math.sin(query.life_time * 3200) * 55"
           ]
         },
         "stinger": {
@@ -35,6 +21,20 @@
             "math.sin(query.life_time * 420) * 8",
             0,
             0
+          ]
+        },
+        "leftwing_bone": {
+          "rotation": [
+            0,
+            0,
+            "math.sin(query.life_time * 3200) * 55"
+          ]
+        },
+        "rightwing_bone": {
+          "rotation": [
+            0,
+            0,
+            "-math.sin(query.life_time * 3200) * 55"
           ]
         }
       }

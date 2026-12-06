@@ -42,3 +42,13 @@ y probar una Luna Roja solo en ese mundo de pruebas (el comando altera la hora).
 La integridad del ZIP, JSON, dependencias y presencia de script/componentes se
 comprueban al construir. El paquete completo aún requiere prueba en el dispositivo;
 el éxito de E es evidencia parcial, no una corrección total confirmada.
+
+
+## Actualización visual 1.5.8
+
+El usuario confirmó que 1.5.7 completa funciona y mostró la abeja en juego, pero
+pidió respetar la silueta vanilla. La versión 1.5.8 usa la geometría oficial vanilla
+con textura derivada infectada y conserva los ajustes de render básico de 1.5.7.
+El generador `tools/build_compat.py` ahora produce 1.5.8. Las pruebas verifican que
+los huesos/cubos/UV/pivotes coincidan con la referencia vanilla; la nueva apariencia
+requiere confirmación en juego.

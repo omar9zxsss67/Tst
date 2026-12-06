@@ -16,7 +16,17 @@ Primera ampliación del bestiario. No incluye todavía árboles, panales, miel i
 
 ## Recursos
 
-Modelo original de cubos con cuerpo rayado, ojos rojos, lesión carnosa lateral, seis patas, antenas y aguijón óseo. Atlas pixel art RGBA de 64×64, membranas con recortes transparentes, alas animadas, oscilación corporal y mapa MERS con ojos emisivos para renderizadores compatibles. En el renderizador estándar los ojos mantienen el rojo de la textura, sin prometer emisión de luz real.
+Modelo basado en la abeja vanilla oficial: mismos cubos, proporciones, antenas,
+patas, aguijón, alas, pivotes y UV. Solo cambia el identificador de geometría.
+La textura deriva del atlas vanilla y conserva rayas y transparencia; incorpora
+manchas localizadas de tejido rojizo, ojos infectados y un tinte leve en las alas.
+Las animaciones usan los nombres de huesos vanilla. Referencias en
+`tools/reference/README.md`.
+
+La distribución completa `Parasitos_v1.5.8_render_basico.mcaddon` conserva el ajuste
+de renderizado de 1.5.7 que el usuario confirmó que funciona. No incluye PBR/MERS
+ni material personalizado del cielo. El modelo anterior de silueta inventada fue
+reemplazado; ya no se usa.
 
 Huevo generador bicolor, traducciones `es_ES`, `es_MX` y `en_US`. Reutiliza eventos sonoros vanilla de abeja con tono reducido, sin archivos de audio externos.
 
