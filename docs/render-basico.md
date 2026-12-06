@@ -52,3 +52,20 @@ con textura derivada infectada y conserva los ajustes de render básico de 1.5.7
 El generador `tools/build_compat.py` ahora produce 1.5.8. Las pruebas verifican que
 los huesos/cubos/UV/pivotes coincidan con la referencia vanilla; la nueva apariencia
 requiere confirmación en juego.
+
+## Actualización 1.5.9: infección marcada e iconos
+
+La abeja conserva exactamente el modelo vanilla; la textura cambia a tejido
+rosado con lesiones carmesí, segmentación oscura y membranas con venas rojizas,
+usando la paleta del cerdo infectado como referencia. Conserva el canal alfa vanilla.
+
+Se identificó que las 30 entradas de `textures/item_texture.json` apuntaban a PNG
+inexistentes en `textures/items/parasitos`. Se añadieron 30 iconos originales de
+16×16, con siluetas según el objeto y variantes de huevos generadores. La abeja
+continúa con huevo bicolor nativo (sin requerir imagen propia).
+
+Regeneración: `.venv/bin/python tools/build_item_icons.py` (Pillow requerido).
+Pruebas nuevas verifican existencia y firma PNG de cada ruta del atlas, y que
+objetos y huevos con textura referencien claves existentes. La distribución
+`Parasitos_v1.5.9_render_basico.mcaddon` incluye los iconos. Validación visual
+dentro del juego aún pendiente; usar solo BP y RP 1.5.9, sin pruebas diagnósticas.

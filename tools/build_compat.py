@@ -8,14 +8,14 @@ from build_diagnostics import ROOT, FOLDERS, basic_render_files
 
 def main():
     files = basic_render_files()
-    version = [1, 5, 8]
+    version = [1, 5, 9]
     manifests = {}
     for folder in FOLDERS:
         key = folder + '/manifest.json'
         data = json.loads(files[key])
         data['header']['version'] = version
         kind = 'Infección' if folder == FOLDERS[0] else 'Recursos'
-        data['header']['name'] = f'Parásitos: {kind} v1.5.8 (Render básico)'
+        data['header']['name'] = f'Parásitos: {kind} v1.5.9 (Render básico)'
         data['header']['description'] = 'Versión completa con abeja infectada. Sin PBR/MERS ni material personalizado del cielo. Compatibilidad en evaluación.'
         for module in data['modules']:
             module['version'] = version
@@ -31,7 +31,7 @@ def main():
         lines = []
         for line in text.splitlines():
             if line.startswith('pack.name='):
-                line = 'pack.name=Parásitos: Recursos v1.5.8 (Render básico)'
+                line = 'pack.name=Parásitos: Recursos v1.5.9 (Render básico)'
             elif line.startswith('pack.description='):
                 line = 'pack.description=Texturas y modelos con render básico, sin PBR/MERS.'
             lines.append(line)
@@ -40,7 +40,7 @@ def main():
         for dep in manifest.get('dependencies', []):
             if 'uuid' in dep:
                 assert dep['version'] == manifests[dep['uuid']]['header']['version']
-    path = ROOT / 'artifacts/Parasitos_v1.5.8_render_basico.mcaddon'
+    path = ROOT / 'artifacts/Parasitos_v1.5.9_render_basico.mcaddon'
     with ZipFile(path, 'w', ZIP_DEFLATED) as archive:
         for key, value in sorted(files.items()):
             archive.writestr(key, value)
