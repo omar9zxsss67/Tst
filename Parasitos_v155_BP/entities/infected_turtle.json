@@ -184,6 +184,11 @@
                         "test": "is_family",
                         "subject": "other",
                         "value": "rabbit"
+                      },
+                      {
+                        "test": "is_family",
+                        "subject": "other",
+                        "value": "cat"
                       }
                     ]
                   }
