@@ -63,3 +63,7 @@ item.spawn_egg.entity.parasitos:flesh_abomination.name=Huevo generador de Gólem
 entity.parasitos:blood_skybox.name=Cielo Carmesí
 entity.parasitos:infected_bee.name=Abeja Parasitaria Infectada
 item.spawn_egg.entity.parasitos:infected_bee.name=Huevo generador de Abeja Parasitaria Infectada
+tile.parasitos:infected_oak_log.name=Tronco de roble infectado
+tile.parasitos:infected_oak_leaves.name=Hojas de roble infectadas
+tile.parasitos:infected_bee_nest.name=Nido de abejas infectado
+tile.parasitos:infected_beehive.name=Colmena infectada

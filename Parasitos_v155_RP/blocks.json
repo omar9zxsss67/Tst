@@ -1,0 +1,19 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "parasitos:infected_oak_log": {
+    "sound": "wood"
+  },
+  "parasitos:infected_oak_leaves": {
+    "sound": "grass"
+  },
+  "parasitos:infected_bee_nest": {
+    "sound": "wood"
+  },
+  "parasitos:infected_beehive": {
+    "sound": "wood"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "resource_pack_name": "parasitos_infeccion",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "parasitos_bee_nest_bottom": {
+      "textures": "textures/blocks/parasitos/parasitos_bee_nest_bottom"
+    },
+    "parasitos_bee_nest_front": {
+      "textures": "textures/blocks/parasitos/parasitos_bee_nest_front"
+    },
+    "parasitos_bee_nest_side": {
+      "textures": "textures/blocks/parasitos/parasitos_bee_nest_side"
+    },
+    "parasitos_bee_nest_top": {
+      "textures": "textures/blocks/parasitos/parasitos_bee_nest_top"
+    },
+    "parasitos_beehive_front": {
+      "textures": "textures/blocks/parasitos/parasitos_beehive_front"
+    },
+    "parasitos_beehive_side": {
+      "textures": "textures/blocks/parasitos/parasitos_beehive_side"
+    },
+    "parasitos_beehive_top": {
+      "textures": "textures/blocks/parasitos/parasitos_beehive_top"
+    },
+    "parasitos_leaves_oak": {
+      "textures": "textures/blocks/parasitos/parasitos_leaves_oak"
+    },
+    "parasitos_log_oak": {
+      "textures": "textures/blocks/parasitos/parasitos_log_oak"
+    },
+    "parasitos_log_oak_top": {
+      "textures": "textures/blocks/parasitos/parasitos_log_oak_top"
+    }
+  }
+}

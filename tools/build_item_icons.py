@@ -91,6 +91,8 @@ def main():
     for entry in atlas['texture_data'].values():
         path=RP/(entry['textures']+'.png')
         path.parent.mkdir(parents=True,exist_ok=True)
+        if path.exists():
+            continue  # Never overwrite the user's restored original icons.
         icon(path.stem).save(path)
     print('Generated',len(atlas['texture_data']),'inventory icons')
 

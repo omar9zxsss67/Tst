@@ -1,3 +1,4 @@
+import { registerInfectedGrove } from "./infected_grove.js";
 import {
   world,
   system,
@@ -1352,6 +1353,7 @@ const ScytheWeaponComponent = {
 
 system.beforeEvents.startup.subscribe((initEvent) => {
   const { itemComponentRegistry, customCommandRegistry } = initEvent;
+  registerInfectedGrove(initEvent);
 
   if (itemComponentRegistry) {
     itemComponentRegistry.registerCustomComponent("parasitos:purifier_item", PurifierItemComponent);

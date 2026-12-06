@@ -63,3 +63,7 @@ item.spawn_egg.entity.parasitos:flesh_abomination.name=Spawn Infected Parasite I
 entity.parasitos:blood_skybox.name=Crimson Sky
 entity.parasitos:infected_bee.name=Infected Parasitic Bee
 item.spawn_egg.entity.parasitos:infected_bee.name=Infected Bee Spawn Egg
+tile.parasitos:infected_oak_log.name=Infected Oak Log
+tile.parasitos:infected_oak_leaves.name=Infected Oak Leaves
+tile.parasitos:infected_bee_nest.name=Infected Bee Nest
+tile.parasitos:infected_beehive.name=Infected Beehive

@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "parasitos:infected_oak_log",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "parasitos_log_oak",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "parasitos_log_oak_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "parasitos_log_oak_top",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2
+      },
+      "minecraft:map_color": "#B86365",
+      "minecraft:loot": "loot_tables/blocks/infected_oak_log.json"
+    }
+  }
+}
