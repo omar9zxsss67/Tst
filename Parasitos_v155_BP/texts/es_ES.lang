@@ -60,3 +60,5 @@ entity.parasitos:infected_spider.name=Araña Parasitaria Infectada
 item.spawn_egg.entity.parasitos:infected_spider.name=Huevo generador de Araña Parasitaria Infectada
 entity.parasitos:flesh_abomination.name=Gólem de Hierro Parasitario Infectado
 item.spawn_egg.entity.parasitos:flesh_abomination.name=Huevo generador de Gólem de Hierro Parasitario Infectado
+tile.parasitos:nest_flesh.name=Tejido del nido
+tile.parasitos:nest_core.name=Núcleo del nido

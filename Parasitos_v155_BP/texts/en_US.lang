@@ -60,3 +60,5 @@ entity.parasitos:infected_spider.name=Infected Parasite Spider
 item.spawn_egg.entity.parasitos:infected_spider.name=Spawn Infected Parasite Spider
 entity.parasitos:flesh_abomination.name=Infected Parasite Iron Golem
 item.spawn_egg.entity.parasitos:flesh_abomination.name=Spawn Infected Parasite Iron Golem
+tile.parasitos:nest_flesh.name=Nest Flesh
+tile.parasitos:nest_core.name=Nest Core

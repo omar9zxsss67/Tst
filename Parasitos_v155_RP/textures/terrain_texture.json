@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "parasitos_infeccion",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "parasitos_nest_flesh": {
+      "textures": "textures/blocks/parasitos/nest_flesh"
+    },
+    "parasitos_nest_core": {
+      "textures": "textures/blocks/parasitos/nest_core"
+    }
+  }
+}
